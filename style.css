@@ -1,0 +1,190 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Times New Roman', Times, serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: rgb(255, 255, 255);
+}
+
+.navbar {
+    padding: 17px;
+    background-color: #1d1d1f;
+}
+
+.nav {
+    margin-left: 150px;
+}
+
+.container {
+    display: inline;
+    padding: 3px;
+}
+
+a {
+    padding-left: 36px;
+    text-decoration: none;
+    color: #cecccc;
+}
+
+/* Section 1 */
+.section1 {
+    position: relative;
+    min-height: 100vh; /* Ensure section takes full viewport height */
+}
+
+.img1 {
+    height: 100%;
+    width: 100%;
+    object-fit: cover; /* Changed to cover for better image scaling */
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+
+.head {
+    
+    color: white;
+    position: relative;
+    z-index: 2; /* Ensure text is above image */
+    text-align: center;
+    padding: 20px;
+}
+
+.heading1 {
+    padding-top: 30px;
+    font-size: 80px;
+    font-weight: bolder;
+}
+
+.para {
+    font-size: 40px;
+    font-weight: bold;
+}
+
+/* Section 2 */
+.section2 {
+    position: relative;
+    min-height: 100vh;
+}
+
+.img2 {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+
+.head2 {
+    
+    color: #5d6e7c;
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    padding: 20px;
+}
+
+.heading2 {
+    padding-top: 30px;
+    font-size: 80px;
+    font-weight: bolder;
+}
+
+.para2, .para21 {
+    font-size: 40px;
+    font-weight: normal; /* Adjusted for readability */
+}
+
+/* Section 3 */
+.section3 {
+    position: relative;
+    min-height: 100vh;
+    margin-bottom: 10px;
+}
+
+.img3 {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+
+.head3 {
+   
+    color: white; /* Ensure text is visible */
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    padding: 20px;
+}
+
+.heading3 {
+    padding-top: 30px;
+    font-size: 80px;
+    font-weight: bolder;
+    color: white;
+}
+
+.para3 {
+    font-size: 40px;
+    font-weight: bold;
+    color: white; /* Ensure text is visible */
+}
+
+/* Buttons */
+.learnMore {
+    background-color: #0077ed;
+    color: white;
+    margin-right: 20px;
+    margin-bottom: 20px;
+}
+
+button {
+    margin-top: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    border-radius: 25px;
+    padding: 14px;
+    border: none;
+    font-size: 20px;
+    letter-spacing: 1.5px;
+    font-weight: 300;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+.buy, .buy2 {
+    color: #0077ed;
+    background-color: transparent;
+    border: 1px solid #0077ed;
+}
+
+/* section 4 */
+.boxes{
+   width: 100%;
+   height: 900px; /* Occupy 50% of screen width */
+    
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* Two columns */
+    grid-template-rows: repeat(3, auto); /* Three rows, auto height */
+    gap: 20px; /* Space between grid items */
+}
+.cont{
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+img .contImg{
+    object-fit: cover;
+}
