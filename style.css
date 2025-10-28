@@ -180,11 +180,15 @@ button {
 .cont{
     background-color: white;
     border-radius: 10px;
-    padding: 20px;
+    
     text-align: center;
-    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
     overflow: hidden;
+    height: 800px;
 }
-img .contImg{
+.cont  Img{
     object-fit: cover;
+    width: 700px;
+    height: 800px;
+    
 }
